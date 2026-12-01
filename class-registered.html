@@ -462,13 +462,9 @@ header.nav.open .nav-toggle .x{display:block}
     <div class="cls-card">
       <span class="eyebrow">Step 2 of 2</span>
       <h2>Add yourself to the class roster</h2>
-      <p style="color:var(--muted);margin-top:.4em">On the next page, find the <b>January 16</b> class and click <b>Student Registration</b>. Enter your first name, last name, and email, then click <b>Sign Up</b>. Leave the Code box blank.</p>
-      <p style="margin:22px 0 6px"><a class="btn btn-blue" href="https://otis.osmanager4.com/#/openEnrollment?co=1&cid=12175733">Go to class sign-up</a></p>
-      <div class="cls-meta">
-        <div><b>Date</b>Saturday, January 16, 2027</div>
-        <div><b>Time</b>8:30 AM – 12:00 PM</div>
-        <div><b>Location</b>Metanoia Center<br>115 N Wayne Ave, Lockland, OH 45215</div>
-      </div>
+      <p style="color:var(--muted);margin-top:.4em">On the next page, find <b>the class date you paid for</b> and click <b>Student Registration</b>. Enter your first name, last name, and email, then click <b>Sign Up</b>. Leave the Code box blank.</p>
+      <p style="margin:22px 0 6px"><a class="btn btn-blue" id="otisLink" href="https://otis.osmanager4.com/#/openEnrollment?co=1&amp;cid=12175733">Go to class sign-up</a></p>
+      <p style="color:var(--muted);font-size:.95rem">Your class date, time, and address are on your Stripe receipt and on our <a href="classes.html" style="color:var(--blue);font-weight:600">Classes page</a>.</p>
       <ul class="cls-list">
         <li>Your Stripe receipt is on its way to your email.</li>
         <li>Wear comfortable clothes; you'll practice skills on the floor.</li>
@@ -526,6 +522,10 @@ header.nav.open .nav-toggle .x{display:block}
   document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
   window.addEventListener('resize',function(){if(window.innerWidth>860)set(false);});
 })();
+</script>
+<script>
+// Each class's Stripe link redirects here with ?site=<Otis site ID> so payers land on the right venue's sign-up list.
+(function(){var m=location.search.match(/[?&]site=(\d{5,12})/);if(m){document.getElementById('otisLink').href='https://otis.osmanager4.com/#/openEnrollment?co=1&cid='+m[1];}})();
 </script>
 </body>
 </html>
