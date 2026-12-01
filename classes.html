@@ -416,6 +416,11 @@ header.nav.open .nav-toggle .x{display:block}
 .cls-note a{color:var(--blue);font-weight:600}
 .cls-list a{color:var(--blue);overflow-wrap:anywhere}
 @media(max-width:760px){.cls-meta{grid-template-columns:1fr}.cls-steps{grid-template-columns:1fr}.cls-card{padding:26px 22px}}
+.cls-rows{display:grid;gap:12px}
+.cls-row{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#F6F3EC;border-radius:14px;padding:16px 18px}
+.cls-row b{display:block;font-size:1.05rem}
+.cls-row span{color:var(--muted);font-size:.93rem}
+@media(max-width:760px){.cls-row{flex-direction:column;align-items:flex-start}}
 </style>
 </head>
 <body>
@@ -459,19 +464,31 @@ header.nav.open .nav-toggle .x{display:block}
 
   <section class="cls-sec"><div class="wrap">
     <div class="cls-card">
-      <span class="eyebrow">Upcoming class</span>
+      <span class="eyebrow">Upcoming classes</span>
       <h2>CPR/AED + First Aid (Adult, Child &amp; Infant)</h2>
-      <div class="cls-meta">
-        <div><b>Date</b>Saturday, January 16, 2027</div>
-        <div><b>Time</b>8:30 AM – 12:00 PM</div>
-        <div><b>Location</b>Metanoia Center<br>115 N Wayne Ave, Lockland, OH 45215</div>
+      <p style="color:var(--muted);margin:.3em 0 18px">Held the third Saturday of every month. Class size is limited to 10.</p>
+      <div class="cls-rows">
+        <!-- CLASS: Saturday, January 16, 2027 -->
+        <div class="cls-row">
+          <div><b>Saturday, January 16, 2027</b><span>8:30 AM – 12:00 PM · Metanoia Center, 115 N Wayne Ave, Lockland, OH 45215</span></div>
+          <a class="btn btn-blue" href="https://buy.stripe.com/fZu28q85E0ucdAp4xh7IY01">Register &amp; pay</a>
+        </div>
+        <!-- CLASS: Saturday, March 20, 2027 -->
+        <div class="cls-row">
+          <div><b>Saturday, March 20, 2027</b><span>8:30 AM – 12:00 PM · Metanoia Center, 115 N Wayne Ave, Lockland, OH 45215</span></div>
+          <a class="btn btn-blue" href="https://buy.stripe.com/5kQ3cudpYgta9k92p97IY02">Register &amp; pay</a>
+        </div>
+        <!-- CLASS: Saturday, May 15, 2027 -->
+        <div class="cls-row">
+          <div><b>Saturday, May 15, 2027</b><span>8:30 AM – 12:00 PM · Metanoia Center, 115 N Wayne Ave, Lockland, OH 45215</span></div>
+          <a class="btn btn-blue" href="https://buy.stripe.com/00w14meu23Go67X2p97IY03">Register &amp; pay</a>
+        </div>
       </div>
-      <div class="cls-steps">
+      <div class="cls-steps" style="margin-top:24px">
         <div class="cls-step">
           <span class="num">1</span>
           <h3>Reserve your seat</h3>
-          <p>Pay securely through Stripe to hold your spot. Class size is limited to 10.</p>
-          <a class="btn btn-blue" href="https://buy.stripe.com/fZu28q85E0ucdAp4xh7IY01">Register &amp; pay</a>
+          <p>Pick your date and pay securely through Stripe to hold your spot.</p>
         </div>
         <div class="cls-step">
           <span class="num">2</span>
