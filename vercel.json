@@ -1,5 +1,6 @@
 {
-  "rewrites": [
-    { "source": "/", "has": [{ "type": "host", "value": "vault.survivingtheemergency.com" }], "destination": "/vault.html" }
+  "routes": [
+    { "src": "/", "has": [{ "type": "host", "value": "vault.survivingtheemergency.com" }], "dest": "/vault.html" },
+    { "handle": "filesystem" }
   ]
 }
