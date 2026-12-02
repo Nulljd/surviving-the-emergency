@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cert Vault | Every cert in one place, ready the day you recertify</title>
+<meta name="description" content="Cert Vault stores every certification card, CE certificate and training record you hold in one secure place, then hands you one compiled recert packet when it's time to renew. For fire, EMS, nursing, dental and medical professionals.">
+<link rel="canonical" href="https://vault.survivingtheemergency.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cert Vault">
+<meta property="og:title" content="Cert Vault | Never hunt for a cert again">
+<meta property="og:description" content="Email your certs in. We file and protect them. At recert time you get one compiled packet of everything from that cycle.">
+<meta property="og:url" content="https://vault.survivingtheemergency.com/">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23162238'/%3E%3Cpath d='M16 6l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10V9z' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M12.5 15.5l2.5 2.5 4.5-5' fill='none' stroke='%23D0172F' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --navy:#162238; --navy-2:#0F182A; --red:#D0172F; --red-deep:#A8101F;
+  --paper:#F5F2EC; --card:#fff; --text:#1B2333; --muted:#5E6675; --line:rgba(27,35,51,.12);
+  --head:"Oswald",Impact,sans-serif; --body:"Inter",system-ui,sans-serif;
+  --r:18px; --shadow:0 4px 14px rgba(20,30,40,.05),0 24px 56px -28px rgba(20,30,40,.25);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--head);font-weight:700;text-transform:uppercase;letter-spacing:.01em;line-height:1.02;margin:0}
+.btn{display:inline-flex;align-items:center;gap:.5em;font-weight:600;padding:.85em 1.6em;border-radius:999px;text-decoration:none;font-size:1rem;transition:.18s;border:1.5px solid transparent}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-deep);transform:translateY(-2px)}
+.btn-line{border-color:rgba(255,255,255,.55);color:#fff}.btn-line:hover{background:#fff;color:var(--navy)}
+
+/* header */
+.top{background:var(--navy);color:#fff}
+.top-in{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:30px;height:30px}
+.brand b{font-family:var(--head);font-size:1.3rem;letter-spacing:.06em;text-transform:uppercase}
+.top nav{display:flex;gap:26px;align-items:center}
+.top nav a{text-decoration:none;font-weight:500;font-size:.95rem;color:rgba(255,255,255,.78)}
+.top nav a:hover{color:#fff}
+@media(max-width:760px){.top nav a:not(.btn){display:none}}
+
+/* hero */
+.hero{background:linear-gradient(165deg,var(--navy),var(--navy-2));color:#fff;padding:72px 0 84px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-140px;top:-120px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(208,23,47,.22),transparent 68%)}
+.hero .wrap{position:relative;z-index:1}
+.tag{display:inline-block;background:var(--red);color:#fff;font-family:var(--head);font-weight:600;letter-spacing:.12em;font-size:.8rem;padding:6px 14px;border-radius:4px;text-transform:uppercase}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);margin:20px 0 18px}
+.hero p.lead{font-size:1.2rem;color:rgba(255,255,255,.85);max-width:640px;margin:0 0 26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+.chips li{border:1.5px solid rgba(255,255,255,.55);border-radius:999px;padding:4px 14px;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+
+/* problem */
+.band{background:#EAE5DC;padding:30px 0}
+.band .wrap{display:grid;grid-template-columns:220px 1fr;gap:24px;align-items:center}
+.band h2{color:var(--red);font-size:1.5rem}
+.band p{margin:0;color:var(--muted)}
+@media(max-width:700px){.band .wrap{grid-template-columns:1fr;gap:6px}}
+
+section.pad{padding:76px 0}
+.sec-h{font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:10px}
+.sec-sub{color:var(--muted);max-width:640px;margin:0 0 36px}
+
+/* how */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{background:var(--card);border-radius:var(--r);padding:26px 22px;box-shadow:var(--shadow);position:relative}
+.step .n{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-family:var(--head);font-size:1.2rem;margin-bottom:14px}
+.step:last-child .n{background:var(--red)}
+.step h3{font-size:1.15rem;margin-bottom:6px}
+.step p{margin:0;color:var(--muted);font-size:.96rem}
+.step code{font-family:var(--body);font-weight:600;color:var(--text)}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* features */
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:14px 40px;list-style:none;padding:0;margin:0}
+.feat li{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}
+.feat svg{flex:none;width:22px;height:22px;stroke:var(--red);margin-top:3px}
+.feat b{display:block}
+.feat span{color:var(--muted);font-size:.96rem}
+@media(max-width:760px){.feat{grid-template-columns:1fr}}
+
+/* price */
+.price{background:var(--red);color:#fff;border-radius:24px;padding:44px 28px;text-align:center;max-width:560px;margin:0 auto;box-shadow:0 30px 60px -30px rgba(208,23,47,.6)}
+.price small{font-family:var(--head);letter-spacing:.14em;font-size:.85rem;text-transform:uppercase;opacity:.9}
+.price .amt{font-family:var(--head);font-weight:700;font-size:5rem;line-height:1;margin:10px 0 6px}
+.price .amt span{font-size:1.6rem;opacity:.9}
+.price p{margin:0 0 24px;opacity:.92}
+.price .btn{background:#fff;color:var(--red)}
+.price .btn:hover{background:var(--navy);color:#fff}
+.price .note{font-size:.88rem;opacity:.85;margin:16px 0 0}
+
+/* faq */
+.faq{max-width:820px}
+details{background:var(--card);border-radius:14px;margin-bottom:10px;box-shadow:0 2px 10px rgba(20,30,40,.05)}
+summary{cursor:pointer;list-style:none;padding:18px 22px;font-weight:600;display:flex;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--head);font-size:1.4rem;line-height:1;color:var(--red)}
+details[open] summary::after{content:"\2013"}
+details .a{padding:0 22px 20px;color:var(--muted)}
+details .a p{margin:0 0 10px}
+
+/* signup */
+.signup{background:var(--navy);color:#fff;border-radius:28px;padding:52px 40px;display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
+.signup h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:12px}
+.signup p{color:rgba(255,255,255,.82);margin:0 0 10px}
+.signup ol{margin:0;padding-left:20px;color:rgba(255,255,255,.88)}
+.signup ol li{margin-bottom:8px}
+.signup .box{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:26px}
+.signup .box a.mail{display:block;font-weight:600;font-size:1.05rem;word-break:break-all;margin:4px 0 18px;color:#fff}
+@media(max-width:820px){.signup{grid-template-columns:1fr;padding:38px 24px}}
+
+.disclaim{font-size:.88rem;color:var(--muted);max-width:820px;margin:34px auto 0;text-align:center}
+
+footer{padding:34px 0 44px;color:var(--muted);font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+footer a{color:var(--text)}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4l10 3.6v7.2c0 6.2-4.2 10.7-10 12.4C10.2 25.5 6 21 6 14.8V7.6z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><path d="M11.8 15.6l3 3 5.4-6" fill="none" stroke="#D0172F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <b>Cert Vault</b>
+    </a>
+    <nav>
+      <a href="#how">How it works</a>
+      <a href="#price">Price</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-red" href="#signup" style="padding:.6em 1.2em">Sign up</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="tag">Personal Cert Vault</span>
+    <h1>Never hunt for<br>a cert again.</h1>
+    <p class="lead">Every certification card, CE certificate and training record you hold, stored safely in one place and ready the day you recertify.</p>
+    <ul class="chips"><li>Fire</li><li>EMS</li><li>Nursing</li><li>Dental</li><li>Medical &amp; allied health</li><li>And more</li></ul>
+    <div class="cta-row">
+      <a class="btn btn-red" href="#signup">Get set up</a>
+      <a class="btn btn-line" href="#how">See how it works</a>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap">
+    <h2>Sound familiar?</h2>
+    <p>A CPR card lost in a gear pocket. CE certificates scattered across three inboxes. A recert deadline, a new employer asking for copies, or an audit that wants proof today.</p>
+  </div>
+</div>
+
+<section class="pad" id="how">
+  <div class="wrap">
+    <h2 class="sec-h">How it works</h2>
+    <p class="sec-sub">No app to download and nothing to learn. If you can send an email, you can use Cert Vault.</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Sign up</h3><p>One flat yearly fee. Takes about five minutes.</p></div>
+      <div class="step"><div class="n">2</div><h3>Email your certs</h3><p>Send them to <code>certs@<wbr>survivingtheemergency.com</code>. A PDF or a clear phone photo works.</p></div>
+      <div class="step"><div class="n">3</div><h3>We file them</h3><p>Indexed by name, course, date, CE hours and expiration. You get a reply confirming what was saved.</p></div>
+      <div class="step"><div class="n">4</div><h3>Recert time</h3><p>Ask for your packet: one PDF with a summary page and a copy of every cert from that cycle.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="sec-h">What you get</h2>
+    <p class="sec-sub">Built by a career fire officer and instructor who got tired of digging for cards at recert time.</p>
+    <ul class="feat">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg><div><b>Secure cloud storage</b><span>Hosted in Ohio and backed up daily.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg><div><b>Tamper-proof fingerprint</b><span>Every file gets one, proving it hasn't been altered since it was saved.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg><div><b>Running CE totals</b><span>Every reply tells you how many hours you have on file for your current cycle.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg><div><b>One compiled recert packet</b><span>Each renewal cycle, ready to attach to your application or print.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg><div><b>Copies on request</b><span>For a new job, a lost card, or an audit.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg><div><b>Your records stay yours</b><span>They follow you from job to job, not your employer's file cabinet.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg><div><b>Training without a cert counts too</b><span>Describe a drill or in-house class in an email and it's logged as self-reported.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg><div><b>More than one credential</b><span>Paramedic and instructor? Each cert is filed under the credential it counts toward.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="pad" id="price" style="padding-top:20px">
+  <div class="wrap">
+    <div class="price">
+      <small>One flat fee</small>
+      <div class="amt">$100<span> / year</span></div>
+      <p>Less than 28&cent; a day. No per-cert charges, no limits.</p>
+      <a class="btn" href="#signup">Sign up</a>
+      <p class="note">Group or department pricing available. Ask us.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="faq" style="padding-top:20px">
+  <div class="wrap faq">
+    <h2 class="sec-h">Questions</h2>
+    <details><summary>What can I send?</summary><div class="a"><p>CE certificates, CPR/BLS, ACLS, PALS, PHTLS and similar cards (eCards are fine), refresher and transition course certificates, and any other training record your certifying agency accepts. Send both sides of a card if the back has hours or a course number.</p></div></details>
+    <details><summary>Do you verify my certificates?</summary><div class="a"><p>No. Certificates from other providers are stored exactly as you send them. We don't verify their authenticity, validity or expiration status, and including one in your packet isn't confirmation that it's current or genuine. Only send your own certificates, unaltered.</p></div></details>
+    <details><summary>Does the packet guarantee my recert is approved?</summary><div class="a"><p>No. Your certifying agency decides which courses and hours count. We organize and keep what you send; meeting the requirements and submitting on time is still up to you. Keep your original certificates.</p></div></details>
+    <details><summary>What shouldn't I send?</summary><div class="a"><p>Social Security numbers, driver's licenses, medical records, pay stubs or payment information. We only need the certificate.</p></div></details>
+    <details><summary>How long do you keep my documents?</summary><div class="a"><p>Until one year after your recertification period ends. Then they're securely destroyed and the destruction is logged. You can ask for a copy of everything we hold, or ask us to remove a certificate, at any time.</p></div></details>
+    <details><summary>Who can see my certificates?</summary><div class="a"><p>Only you and us. They're kept in a private system that isn't shared with your employer or anyone else unless you ask us to send copies.</p></div></details>
+  </div>
+</section>
+
+<section class="pad" id="signup" style="padding-top:20px">
+  <div class="wrap">
+    <div class="signup">
+      <div>
+        <h2>Sign up today</h2>
+        <p>Email us and we'll get you set up. Here's what to include:</p>
+        <ol>
+          <li>Your full name</li>
+          <li>Each credential you want tracked (for example, Ohio EMS Paramedic) and its expiration date</li>
+          <li>Every email address you'll send certs from</li>
+        </ol>
+      </div>
+      <div class="box">
+        <div style="font-size:.85rem;opacity:.75;text-transform:uppercase;letter-spacing:.08em">To sign up</div>
+        <a class="mail" href="mailto:survivingtheemergency@gmail.com?subject=Cert%20Vault%20Sign%20Up&amp;body=Full%20name%3A%0ACredential(s)%20and%20expiration%20date(s)%3A%0AEmail%20address(es)%20I'll%20send%20certs%20from%3A%0A">survivingtheemergency@gmail.com</a>
+        <div style="font-size:.85rem;opacity:.75;text-transform:uppercase;letter-spacing:.08em">Already signed up? Send certs to</div>
+        <a class="mail" href="mailto:certs@survivingtheemergency.com" style="margin-bottom:22px">certs@survivingtheemergency.com</a>
+        <a class="btn btn-red" href="mailto:survivingtheemergency@gmail.com?subject=Cert%20Vault%20Sign%20Up&amp;body=Full%20name%3A%0ACredential(s)%20and%20expiration%20date(s)%3A%0AEmail%20address(es)%20I'll%20send%20certs%20from%3A%0A">Email to sign up</a>
+      </div>
+    </div>
+    <p class="disclaim">Certificates from other providers are stored exactly as submitted. Cert Vault does not verify the authenticity, validity, or expiration status of third-party certificates, and storing one is not confirmation that it is current or genuine.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Cert Vault, a service of Surviving the Emergency, LLC. All rights reserved.</span>
+    <span><a href="mailto:survivingtheemergency@gmail.com">survivingtheemergency@gmail.com</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

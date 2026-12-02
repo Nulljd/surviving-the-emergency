@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "has": [{ "type": "host", "value": "vault.survivingtheemergency.com" }], "destination": "/vault.html" }
+  ]
+}
