@@ -427,12 +427,8 @@ header.nav.open .nav-toggle .x{display:block}
 .aed-grid div{background:#F6F3EC;border-radius:16px;padding:18px}
 .aed-grid h3{font-size:1.08rem;margin:0 0 .35em}
 .aed-grid p{color:var(--muted);font-size:.95rem;margin:0}
-.tbl-wrap{overflow-x:auto;margin-top:18px}
-.aed-tbl{width:100%;border-collapse:collapse;font-size:.93rem;min-width:640px}
-.aed-tbl th{text-align:left;font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding:10px 8px;border-bottom:2px solid var(--line)}
-.aed-tbl td{padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-.aed-tbl td span{display:block;color:var(--muted);font-size:.85rem}
-.tbl-note{color:var(--muted);font-size:.82rem;margin-top:10px}
+.brands{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px;padding:0;list-style:none}
+.brands li{background:#F6F3EC;border-radius:999px;padding:.45em 1em;font-weight:600;font-size:.95rem}
 .aed-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .cls-card + .cls-card{margin-top:24px}
 .faq-mini details{border-top:1px solid var(--line);padding:14px 0}
@@ -441,7 +437,7 @@ header.nav.open .nav-toggle .x{display:block}
 @media(max-width:860px){.aed-grid{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Service","name":"AED Sales and Placement","serviceType":"AED sales","provider":{"@type":"LocalBusiness","name":"Surviving the Emergency","url":"https://www.survivingtheemergency.com/","telephone":"+1-513-678-4148","email":"survivingtheemergency@gmail.com"},"areaServed":["Cincinnati, OH","Dayton, OH","Mason, OH","West Chester, OH","Lebanon, OH","Loveland, OH","Milford, OH","Blue Ash, OH","Fairfield, OH","Hamilton, OH","Middletown, OH","Springboro, OH","Kettering, OH","Centerville, OH","Beavercreek, OH","Miamisburg, OH","Germantown, OH"],"brand":["HeartSine","Philips","ZOLL","Cardiac Science","Defibtech","Physio-Control"],"description":"AED sales (Philips HeartStart OnSite and FRx, ZOLL AED Plus and AED 3, Cardiac Science Powerheart G5, Physio-Control LIFEPAK CR2, Defibtech Lifeline and Lifeline VIEW, HeartSine samaritan PAD 350P and 450P) for businesses, schools, churches and offices, with replacement pads and batteries, on-site placement walkthroughs, and CPR/AED training."}
+{"@context":"https://schema.org","@type":"Service","name":"AED Sales and Placement","serviceType":"AED sales","provider":{"@type":"LocalBusiness","name":"Surviving the Emergency","url":"https://www.survivingtheemergency.com/","telephone":"+1-513-678-4148","email":"survivingtheemergency@gmail.com"},"areaServed":["Cincinnati, OH","Dayton, OH","Mason, OH","West Chester, OH","Lebanon, OH","Loveland, OH","Milford, OH","Blue Ash, OH","Fairfield, OH","Hamilton, OH","Middletown, OH","Springboro, OH","Kettering, OH","Centerville, OH","Beavercreek, OH","Miamisburg, OH","Germantown, OH"],"brand":["HeartSine","Philips","ZOLL","Cardiac Science","Defibtech","Physio-Control"],"description":"AED sales for businesses, schools, churches and offices, with replacement pads and batteries, on-site placement walkthroughs, and CPR/AED training."}
 </script>
 </head>
 <body>
@@ -498,25 +494,11 @@ header.nav.open .nav-toggle .x{display:block}
     </div>
 
     <div class="cls-card">
-      <span class="eyebrow">Models</span>
-      <h2>AED models we sell</h2>
-      <p style="color:var(--muted);margin:.3em 0 0">Ten models from six brands, all available through HSI. Every one can be used on children with pediatric pads or a child mode.</p>
-      <div class="tbl-wrap"><table class="aed-tbl">
-        <thead><tr><th>Model</th><th>Self-test</th><th>Warranty</th><th>Battery life</th><th>Adult pad life</th><th>Real-time CPR feedback</th><th>English/Spanish</th></tr></thead>
-        <tbody>
-          <tr><td><b>HeartStart OnSite</b><span>Philips</span></td><td>Daily</td><td>8 yrs</td><td>4 yrs</td><td>2 yrs</td><td>No</td><td>No</td></tr>
-          <tr><td><b>HeartStart FRx</b><span>Philips</span></td><td>Daily</td><td>8 yrs</td><td>4 yrs</td><td>2 yrs</td><td>No</td><td>No</td></tr>
-          <tr><td><b>AED Plus</b><span>ZOLL</span></td><td>Weekly</td><td>7 yrs</td><td>5 yrs</td><td>5 yrs</td><td>Yes</td><td>No</td></tr>
-          <tr><td><b>AED 3</b><span>ZOLL</span></td><td>Weekly</td><td>8 yrs*</td><td>5 yrs</td><td>5 yrs</td><td>Yes</td><td>No</td></tr>
-          <tr><td><b>Powerheart G5</b><span>Cardiac Science</span></td><td>Daily</td><td>8 yrs</td><td>4 yrs</td><td>2 yrs</td><td>Yes</td><td>Yes</td></tr>
-          <tr><td><b>LIFEPAK CR2</b><span>Physio-Control</span></td><td>Daily</td><td>8 yrs</td><td>4 yrs</td><td>4 yrs</td><td>Yes</td><td>Yes</td></tr>
-          <tr><td><b>Lifeline</b><span>Defibtech</span></td><td>Daily</td><td>8 yrs</td><td>5 yrs</td><td>2 yrs</td><td>No</td><td>No</td></tr>
-          <tr><td><b>Lifeline VIEW</b><span>Defibtech</span></td><td>Daily</td><td>8 yrs</td><td>4 yrs</td><td>2 yrs</td><td>No</td><td>Yes</td></tr>
-          <tr><td><b>samaritan PAD 350P</b><span>HeartSine</span></td><td>Weekly</td><td>8 yrs</td><td>4 yrs**</td><td>4 yrs**</td><td>No</td><td>No</td></tr>
-          <tr><td><b>samaritan PAD 450P</b><span>HeartSine</span></td><td>Weekly</td><td>8 yrs</td><td>4 yrs**</td><td>4 yrs**</td><td>Yes</td><td>No</td></tr>
-        </tbody>
-      </table></div>
-      <p class="tbl-note">Typical lifespans as reported by the manufacturers. *ZOLL AED 3 warranty with registration. **HeartSine battery and adult pads come together as one Pad-Pak cartridge.</p>
+      <span class="eyebrow">Brands</span>
+      <h2>AED brands we sell</h2>
+      <ul class="brands">
+        <li>HeartSine</li><li>Philips</li><li>ZOLL</li><li>Cardiac Science</li><li>Defibtech</li><li>Physio-Control</li>
+      </ul>
       <p style="color:var(--muted);margin-top:14px">Not sure which one is right? Tell us about your building and who will be using it, and we'll recommend a model and send you a quote.</p>
       <div class="aed-cta">
         <a class="btn btn-blue" href="index.html?plan=AED%20purchase#cta">Request an AED quote</a>
